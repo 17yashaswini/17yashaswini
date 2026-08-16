@@ -1,15 +1,59 @@
-# 💫 About Me:
-I’m currently working on<br>- MERN Stack Projects<br>- Quickk AI – AI Chat Web App using Groq API<br><br>I’m looking to collaborate on<br>- Full Stack Web Development Projects<br>- Open Source MERN Applications<br>- AI-based Web Applications<br><br>I’m currently learning<br>- Advanced MERN Stack<br>- Next.js<br>- Data Structures & Algorithms<br>- Cloud & Deployment (Docker basics)<br><br>
+# Hi, I'm Yashaswini 👋
 
+### Full-Stack Developer | AI & Backend Enthusiast
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=17yashaswini&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=17yashaswini&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=17yashaswini&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I'm an MCA graduate with hands-on experience building and deploying full-stack and AI-powered applications.
+
+I enjoy taking an idea from **backend architecture and database design to APIs, frontend development, authentication, and deployment**.
+
+### 🚀 What I Work With
+
+* **Languages:** Python, JavaScript, Java, SQL, C++
+* **Frontend:** React.js, Vite, Tailwind CSS
+* **Backend:** Node.js, Express.js, FastAPI, Flask
+* **Databases:** MongoDB, PostgreSQL, MySQL
+* **APIs & Authentication:** REST APIs, JWT, Clerk
+* **AI & ML:** Gemini API, Groq API, OpenAI API, Isolation Forest
+* **Deployment & Tools:** Vercel, Railway, Render, Docker, Git, GitHub
+
+### 🛠️ What I've Built
+
+**CodeGuard AI**
+An AI-powered application focused on analyzing and improving code with an emphasis on practical developer workflows.
+
+**QuickAI**
+An AI SaaS application with a full-stack architecture and AI-powered features.
+
+**Smart Expense Tracker API**
+A backend API designed for managing expense data with structured REST endpoints and database integration.
+
+**Generic Data Ingestion Service**
+A Python-based service designed to accept and process data from different sources through a common ingestion pipeline.
+
+**ATO Shield**
+An account takeover prevention system using machine learning and Isolation Forest to identify suspicious activity.
+
+### 📚 Currently Improving
+
+* Data Structures & Algorithms
+* Backend architecture
+* System design fundamentals
+* AI/ML integration into real-world applications
+* Writing cleaner and more scalable code
+
+### 🎯 I'm Interested In
+
+* Full-Stack Development
+* Backend Engineering
+* AI-powered Applications
+* Software Engineering
+* Building products that solve real-world problems
+
+### 📫 Let's Connect
+
+* 📍 Bangalore, India
+* 💼 Open to Software Engineering, Full-Stack, Backend and AI-related opportunities
 
 ---
-[![](https://visitcount.itsvg.in/api?id=17yashaswini&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+⭐ Thanks for visiting my profile!
