@@ -2,7 +2,7 @@
 
 ### Full-Stack Developer | Backend Engineering | AI-Powered Applications
 
-I'm an **MCA graduate based in Bengaluru, India**, passionate about building software that solves practical problems.
+I'm an **MCA graduate (2026) based in Bengaluru, India**, passionate about building software that solves practical problems.
 
 I enjoy understanding how products work behind the scenes — designing APIs, structuring databases, implementing authentication, integrating AI capabilities, and building intuitive user interfaces.
 
