@@ -1,130 +1,202 @@
+
 # Hey, I'm Yashaswini 👋
 
-### Full-Stack Developer | Backend Engineering | AI-Powered Applications
+### Full-Stack Developer | Backend Engineering | AI Engineering
 
-I'm an **MCA graduate (2026) based in Bengaluru, India**, passionate about building software that solves practical problems.
+MCA Graduate (2026) based in Bengaluru, India.
 
-I enjoy understanding how products work behind the scenes — designing APIs, structuring databases, implementing authentication, integrating AI capabilities, and building intuitive user interfaces.
+I build full-stack applications, backend services, and AI-powered solutions that solve practical problems.
 
-My focus is on writing clean, maintainable code and turning ideas into functional applications.
+I enjoy working across the software development lifecycle — from designing REST APIs and structuring databases to implementing authentication, integrating LLMs, and building intuitive user interfaces.
 
-**Currently exploring:** Backend engineering, scalable system design, and practical applications of AI.
+My interests lie at the intersection of **Software Engineering, Backend Systems, and Generative AI**, with a focus on building reliable, maintainable, and useful applications.
+
+- 🔭 Building full-stack and AI-powered applications.
+- 🤖 Exploring LLM applications, RAG, AI agents, and tool calling.
+- ⚙️ Interested in backend architecture, API development, and system design.
+- 📚 Strengthening DSA and core computer science fundamentals.
+- 💼 Open to Software Engineer, Backend Developer, Full-Stack Developer, and AI Engineer opportunities.
+- 📍 Bengaluru, India | Open to relocation.
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 MCA Graduate — Atria Institute of Technology (2026)
-- 💻 Interested in Full-Stack Development, Backend Engineering and Software Engineering.
-- 🧠 Enjoy building AI-powered applications and working with APIs.
-- 🔧 Interested in backend architecture, database design and problem-solving.
-- 📚 Continuously improving my Data Structures & Algorithms and system design fundamentals.
-- 📍 Bengaluru, India
-- 💼 Open to Software Engineer, Backend Developer and Full-Stack Developer opportunities.
+- 🎓 Master of Computer Applications — Atria Institute of Technology (2026)
+- 💻 Hands-on experience with JavaScript, Python, React.js, Node.js, Express.js, and Flask.
+- 🧠 Experience integrating LLM APIs into practical applications.
+- 🔐 Built applications involving authentication, role-based access control, and payment integration.
+- 🗄️ Worked with MongoDB, MySQL, and REST API development.
+- 🚀 Interested in building scalable backend applications and practical AI solutions.
 
 ---
 
 ## 🚀 Featured Projects
 
-I believe the best way to demonstrate technical ability is through the products you build.
+### 1. CodeGuard AI — AI-Powered Code Security SaaS
 
-### 1. CodeGuard AI
-**AI-Powered Code Security Platform**
+An AI-powered code security platform that analyzes submitted source code and generates structured, severity-based security reports to help developers understand potential vulnerabilities.
 
-An AI-powered platform designed to analyze source code, identify potential security issues and generate structured reports to help developers understand and improve code quality.
+**What I built:**
+- Developed a full-stack SaaS application using React.js and Node.js.
+- Integrated Groq LLM APIs for source code analysis.
+- Designed backend REST APIs using Express.js and MongoDB.
+- Implemented Clerk authentication and Role-Based Access Control (RBAC).
+- Integrated Razorpay for payment processing.
+- Designed a workflow connecting user-submitted code, LLM analysis, and structured security findings.
 
-**Tech:** React.js · Node.js · Express.js · MongoDB · Groq API · Clerk · Razorpay
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · Groq API · Clerk · Razorpay
 
-🔗 [Source Code](https://github.com/17yashaswini/codeGuard-ai)
-
-### 2. QuickAI
-**AI-Powered SaaS Application**
-
-A full-stack AI application featuring conversational AI, file uploads, chat history and content generation capabilities.
-
-**Tech:** React.js · Node.js · Express.js · MongoDB · Groq API · JWT
-
-🔗 [Source Code](https://github.com/17yashaswini/QuickAi)
-
-### 3. Smart Expense Tracker API
-**Backend Development | REST API**
-
-A backend application focused on managing expense data through structured REST APIs and database integration.
-
-**Tech:** JavaScript · Node.js · Express.js · MongoDB
-
-🔗 [Source Code](https://github.com/17yashaswini/smart-expense-tracker-api)
-
-### 4. Generic Data Ingestion Service
-**Python | Backend Engineering**
-
-A Python-based service designed to accept and process data from different sources through a common ingestion pipeline.
-
-**Tech:** Python · Backend Development · Data Processing
-
-🔗 [Explore Repository](https://github.com/17yashaswini/generic-ingestion-service)
-
-### 5. ATO Shield
-**Machine Learning | Cybersecurity**
-
-An account takeover prevention project focused on identifying suspicious account activity using machine learning techniques.
-
-Developed as part of my cybersecurity internship at the SUPRMENTR Centre of Excellence, Atria Institute of Technology.
-
-**Tech:** Python · Flask · MongoDB · REST APIs · Isolation Forest
+🔗 [GitHub Repository](https://github.com/17yashaswini/codeGuard-ai)
 
 ---
 
-## 🛠️ Technical Skills
+### 2. QuickAI — MERN AI Chat Application
 
-| Category | Technologies |
-|---|---|
-| Languages | JavaScript, Python, SQL |
-| Frontend | React.js, Vite, HTML5, CSS3, Tailwind CSS |
-| Backend | Node.js, Express.js, Flask, FastAPI |
-| Databases | MongoDB, MySQL |
-| APIs & Authentication | REST APIs, JWT, Clerk |
-| AI & ML | Groq API, Gemini API, OpenAI API, Isolation Forest |
-| Developer Tools | Git, GitHub, Postman |
-| Deployment | Vercel, Render, Railway |
+A full-stack AI-powered chat application that provides conversational AI capabilities with persistent chat history and file uploads.
+
+**What I built:**
+- Developed a responsive frontend using React.js.
+- Built backend services using Node.js and Express.js.
+- Integrated Groq LLM APIs for AI-generated responses.
+- Implemented JWT authentication and protected API routes.
+- Designed MongoDB-based persistent conversation history.
+- Developed REST APIs for authentication, chat interactions, and conversation management.
+
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · Groq API · JWT
+
+🔗 [GitHub Repository](https://github.com/17yashaswini/QuickAi)
 
 ---
 
-## 📈 What I'm Currently Working On
+### 3. ATO Shield — Account Takeover Detection
 
-- Strengthening Data Structures & Algorithms.
-- Learning backend architecture and system design.
-- Building more production-oriented backend applications.
-- Exploring AI integration beyond basic API-based applications.
-- Improving code quality, testing and software development practices.
+A cybersecurity application developed during my internship at the SUPRMENTR Centre of Excellence, Atria Institute of Technology.
+
+**What I worked on:**
+- Developed an account takeover detection application using Python and Flask.
+- Applied the Isolation Forest algorithm to identify anomalous login behaviour.
+- Built REST APIs for processing login activity.
+- Used MongoDB to store detection-related data.
+- Evaluated the detection workflow using login activity datasets.
+
+**Tech Stack:** Python · Flask · MongoDB · REST APIs · Isolation Forest
+
+**Experience:** Cybersecurity Intern | Feb 2026 – May 2026
+
+---
+
+### 4. Smart Expense Tracker API
+
+A backend-focused application for managing expense data through structured REST APIs and database integration.
+
+**Tech Stack:** JavaScript · Node.js · Express.js · MongoDB
+
+🔗 [GitHub Repository](https://github.com/17yashaswini/smart-expense-tracker-api)
+
+---
+
+### 5. Generic Data Ingestion Service
+
+A Python-based backend service designed to accept and process data from different sources through a common ingestion pipeline.
+
+**Tech Stack:** Python · Backend Development · Data Processing
+
+🔗 [GitHub Repository](https://github.com/17yashaswini/generic-ingestion-service)
+
+---
+
+## 🧠 Technical Skills
+
+**Programming Languages**
+
+JavaScript · Python · SQL
+
+**Frontend Development**
+
+React.js · HTML5 · CSS3 · Tailwind CSS
+
+**Backend Development**
+
+Node.js · Express.js · Flask · REST APIs
+
+**Databases**
+
+MongoDB · MySQL
+
+**Generative AI & AI Engineering**
+
+LLM API Integration · Prompt Engineering · Structured LLM Outputs · Retrieval-Augmented Generation (RAG) · AI Agents · Tool Calling
+
+**Authentication & Integrations**
+
+JWT · Clerk · Razorpay · Groq API · OpenAI API · Gemini API
+
+**Cloud & Developer Tools**
+
+Docker · Git · GitHub · Postman · Vercel · Render · Railway
+
+**Computer Science Fundamentals**
+
+Data Structures & Algorithms · Object-Oriented Programming · DBMS · Computer Networks · Operating Systems
+
+---
+
+## 📚 Currently Learning & Exploring
+
+- Strengthening Data Structures and Algorithms.
+- Exploring advanced LLM application development.
+- Understanding RAG architectures and AI agent workflows.
+- Learning backend architecture and scalable system design.
+- Improving API design, testing, and code quality.
+- Exploring practical applications of AI beyond basic API integration.
 
 ---
 
 ## 🎯 What I'm Looking For
 
-I'm interested in opportunities where I can contribute, learn from experienced engineers and grow as a software developer.
+I'm interested in working with engineering teams where I can build real-world products, solve technical problems, and continuously improve my engineering skills.
 
 **Roles of interest:**
-- Software Development Engineer
+
+- Software Engineer / Software Development Engineer
 - Backend Developer
 - Full-Stack Developer
-- Software Engineer
+- AI Engineer / Generative AI Engineer
 - AI Application Developer
 
 Open to opportunities across Bengaluru and other locations in India.
 
 ---
 
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=17yashaswini&show_icons=true&hide_border=true&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=17yashaswini&layout=compact&hide_border=true&theme=transparent" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=17yashaswini&hide_border=true&theme=transparent" />
+</p>
+
+---
+
 ## 🤝 Let's Connect
 
-I'm always happy to connect with developers, engineers, recruiters and people building interesting products.
+I'm always happy to connect with developers, engineers, recruiters, and people building interesting products.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/yashaswinis1705/)
 - 🐙 [GitHub](https://github.com/17yashaswini)
+- 📧 yashu77saana@gmail.com
 - 📍 Bengaluru, India
 
 ---
 
-⭐ If something here interests you, feel free to explore my repositories!
+<p align="center">
+  <b>Building, learning, and improving — one project at a time.</b>
+</p>
 
-**Thanks for stopping by.**
+<p align="center">
+  ⭐ Feel free to explore my repositories!
+</p>
